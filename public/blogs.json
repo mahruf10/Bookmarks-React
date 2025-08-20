@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "cover": "https://picsum.photos/id/1011/600/400",
+    "title": "Exploring the Mountains",
+    "author": "Alice Johnson",
+    "authorImg": "https://randomuser.me/api/portraits/women/1.jpg",
+    "readingTime": 5,
+    "postDate": "2025-08-10"
+  },
+  {
+    "id": 2,
+    "cover": "https://picsum.photos/id/1012/600/400",
+    "title": "The Beauty of Nature",
+    "author": "Michael Smith",
+    "authorImg": "https://randomuser.me/api/portraits/men/2.jpg",
+    "readingTime": 8,
+    "postDate": "2025-08-12"
+  },
+  {
+    "id": 3,
+    "cover": "https://picsum.photos/id/1013/600/400",
+    "title": "City Lights at Night",
+    "author": "Sofia Lee",
+    "authorImg": "https://randomuser.me/api/portraits/women/3.jpg",
+    "readingTime": 6,
+    "postDate": "2025-08-15"
+  },
+  {
+    "id": 4,
+    "cover": "https://picsum.photos/id/1015/600/400",
+    "title": "Adventures by the Lake",
+    "author": "David Kim",
+    "authorImg": "https://randomuser.me/api/portraits/men/4.jpg",
+    "readingTime": 10,
+    "postDate": "2025-08-17"
+  },
+  {
+    "id": 5,
+    "cover": "https://picsum.photos/id/1016/600/400",
+    "title": "Calm Morning Vibes",
+    "author": "Emma Brown",
+    "authorImg": "https://randomuser.me/api/portraits/women/5.jpg",
+    "readingTime": 7,
+    "postDate": "2025-08-19"
+  }
+]
